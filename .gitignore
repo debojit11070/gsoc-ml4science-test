@@ -1,3 +1,7 @@
+# System files
+_MACOSX/
+.DS_Store
+
 # Dataset
 dataset/
 lense finding/
